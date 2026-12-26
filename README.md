@@ -1,22 +1,70 @@
+<div align="center">
+
+# SUMA JAYANJALI
+
+### AI & ML UNDERGRADUATE | SOFTWARE DEVELOPER
+
+**Think. Create. Innovate.**
+
+Passionate about building innovative digital experiences and solving real-world problems through code and technology.
+
+[🌐 Portfolio](https://sumajayanjali.github.io/my_portfolio/) • [LinkedIn](https://linkedin.com/in/suma-jayanjali-n-52286b348/) • [LeetCode](https://leetcode.com/u/SumaJayanjali/)
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+I'm Suma Jayanjali, an Artificial Intelligence student with a strong foundation in programming, data structures, and web development.
+- 💡 Interested in software development, AI and problem-solving.
+- 🎯 Focused on building practical projects and continuously improving my skills.
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=sumajayanjali&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/pet-device?username=sumajayanjali&mode=dark&v=2026-11-11" width="100%" alt="Anjali's code pet" />
 </picture>
+<p align="center">
+  <i>My pet grows with my contributions, glows after a year of consistency, and sleeps after two inactive weeks.</i>
+</p>
+## 🛠️ Technical Skills
 
-<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
+**Programming:** Java, Python, C
+
+**Web Development:** HTML, CSS, JavaScript
+
+**Core Concepts:** Data Structures, SQL, Artificial Intelligence, Machine Learning
+
+**Tools:** Git, GitHub, VS Code, MySQL
+
+## 🚀 Featured Projects
+
+**01. Smart Traffic Management System**
+
+**02. Item Found or Not**
+
+**03. Cancer Detection System**
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=sumajayanjali&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-about?username=sumajayanjali&mode=dark&v=2026-11-11" width="100%" alt="About Anjali: AI &amp;amp; ML undergraduate building intelligent applications and real-world solutions using machine learning, computer vision, and automation" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=sumajayanjali&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-tank?username=sumajayanjali&mode=dark&v=2026-11-11" width="100%" alt="Anjali's repositories as an aquarium" />
 </picture>
 
-<a href="https://github.com/SumaJayanjali/my_portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=sumajayanjali&i=0&r=my_portfolio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=sumajayanjali&i=0&r=my_portfolio&mode=dark&v=2026-11-11" width="49%" alt="my_portfolio: My Portfolio" /></picture></a>
+## 🎓 Education
 
+**B.Tech – Artificial Intelligence & Machine Learning**  
+Sagi Rama Krishnam Raju Engineering College  
+CGPA: 8.91/10 | 2024–2027
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=sumajayanjali&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-stack?username=sumajayanjali&mode=dark&v=2026-11-11" width="100%" alt="Languages: HTML, CSS, JavaScript" />
-</picture>
+---
 
+<div align="center">
 
-<a href="https://github.com/sumajayanjali">GitHub</a>
+### Let's build something meaningful.
+
+**Building. Learning. Growing.**
+
+📧 [Connect](mailto:sumajayanjali@gmail.com)
+
+</div>
+
