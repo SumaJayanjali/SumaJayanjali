@@ -58,10 +58,6 @@ A machine learning solution that supports early cancer detection by analyzing me
 Sagi Rama Krishnam Raju Engineering College  
 CGPA: 8.91/10 | 2024–2027
 
-**Diploma – Computer Science Engineering**  
-A.A.N.M.&V.V.R.S.R Polytechnic  
-Percentage: 90.4% | 2021–2024
-
 ---
 
 <div align="center">
