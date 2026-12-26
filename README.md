@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Suma Jayanjali 👋
 
-<!--
-**SumaJayanjali/SumaJayanjali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & ML undergraduate building intelligent applications
+and real-world solutions using machine learning,
+computer vision, and automation.
 
-Here are some ideas to get you started:
+### 💻 Tech Stack
+- Java
+- Python
+- Machine Learning
+- Computer Vision
+- SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Projects
+- Smart Traffic Management System
+- Startup Idea Validator
+- Crave – Food Delivery App
+
+### 🔗 Connect with me
+- Portfolio: [Profile](https://sumajayanjali.github.io/my_portfolio/)
+- LinkedIn: [Profile](https://www.linkedin.com/in/suma-jayanjali-nalla-52286b348/)
+- LeetCode: [Profile](https://leetcode.com/u/SumaJayanjali/)
