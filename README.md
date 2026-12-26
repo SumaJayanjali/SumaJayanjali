@@ -66,6 +66,6 @@ CGPA: 8.91/10 | 2024–2027
 
 **Building. Learning. Growing.**
 
-🌐 [Explore My Portfolio](https://sumajayanjali.github.io/my_portfolio/)
+🌐 [Connect](sumajayanjali@gmail.com)
 
 </div>
