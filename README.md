@@ -12,13 +12,13 @@ Passionate about building innovative digital experiences and solving real-world 
 
 </div>
 
----
 
 ## 👩‍💻 About Me
 
 I'm Suma Jayanjali, an Artificial Intelligence student with a strong foundation in programming, data structures, and web development.
 - 💡 Interested in software development, AI and problem-solving.
 - 🎯 Focused on building practical projects and continuously improving my skills.
+
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=sumajayanjali&mode=light&v=2026-11-11" />
@@ -27,6 +27,8 @@ I'm Suma Jayanjali, an Artificial Intelligence student with a strong foundation 
 <p align="center">
   <i>My pet grows with my contributions, glows after a year of consistency, and sleeps after two inactive weeks.</i>
 </p>
+
+
 ## 🛠️ Technical Skills
 
 **Programming:** Java, Python, C
@@ -37,6 +39,7 @@ I'm Suma Jayanjali, an Artificial Intelligence student with a strong foundation 
 
 **Tools:** Git, GitHub, VS Code, MySQL
 
+
 ## 🚀 Featured Projects
 
 **01. Smart Traffic Management System**
@@ -45,10 +48,6 @@ I'm Suma Jayanjali, an Artificial Intelligence student with a strong foundation 
 
 **03. Cancer Detection System**
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=sumajayanjali&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/aqua-tank?username=sumajayanjali&mode=dark&v=2026-11-11" width="100%" alt="Anjali's repositories as an aquarium" />
-</picture>
 
 ## 🎓 Education
 
@@ -57,6 +56,10 @@ Sagi Rama Krishnam Raju Engineering College
 CGPA: 8.91/10 | 2024–2027
 
 ---
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=sumajayanjali&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-tank?username=sumajayanjali&mode=dark&v=2026-11-11" width="100%" alt="Anjali's repositories as an aquarium" />
+</picture>
 
 <div align="center">
 
