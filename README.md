@@ -1,57 +1,27 @@
- <div align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=sumajayanjali&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-tank?username=sumajayanjali&mode=dark&v=2026-11-11" width="100%" alt="Anjali's repositories as an aquarium" />
+</picture>
 
-# SUMA JAYANJALI
+<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
 
-### AI & ML UNDERGRADUATE | SOFTWARE DEVELOPER
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=sumajayanjali&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-about?username=sumajayanjali&mode=dark&v=2026-11-11" width="100%" alt="About Anjali: AI &amp;amp; ML undergraduate building intelligent applications and real-world solutions using machine learning, computer vision, and automation" />
+</picture>
 
-**Think. Create. Innovate.**
+<a href="https://github.com/SumaJayanjali/my_portfolio"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=sumajayanjali&i=0&r=my_portfolio&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=sumajayanjali&i=0&r=my_portfolio&mode=dark&v=2026-11-11" width="49%" alt="my_portfolio: My Portfolio" /></picture></a>
 
-Passionate about building innovative digital experiences and solving real-world problems through code and technology.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=sumajayanjali&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-stack?username=sumajayanjali&mode=dark&v=2026-11-11" width="100%" alt="Languages: HTML, CSS, JavaScript" />
+</picture>
 
-[🌐 Portfolio](https://sumajayanjali.github.io/my_portfolio/) • [LinkedIn](https://linkedin.com/in/suma-jayanjali-n-52286b348/) • [LeetCode](https://leetcode.com/u/SumaJayanjali/)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=sumajayanjali&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-log?username=sumajayanjali&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-</div>
+<a href="https://github.com/sumajayanjali">GitHub</a>
 
----
-
-## 👩‍💻 About Me
-
-I'm Suma Jayanjali, an Artificial Intelligence student with a strong foundation in programming, data structures, and web development.
-- 💡 Interested in software development, AI and problem-solving.
-- 🎯 Focused on building practical projects and continuously improving my skills.
-
-## 🛠️ Technical Skills
-
-**Programming:** Java, Python, C
-
-**Web Development:** HTML, CSS, JavaScript
-
-**Core Concepts:** Data Structures, SQL, Artificial Intelligence, Machine Learning
-
-**Tools:** Git, GitHub, VS Code, MySQL
-
-## 🚀 Featured Projects
-
-**01. Smart Traffic Management System**
-
-**02. Item Found or Not**
-
-**03. Cancer Detection System**
-
-## 🎓 Education
-
-**B.Tech – Artificial Intelligence & Machine Learning**  
-Sagi Rama Krishnam Raju Engineering College  
-CGPA: 8.91/10 | 2024–2027
-
----
-
-<div align="center">
-
-### Let's build something meaningful.
-
-**Building. Learning. Growing.**
-
-📧 [Connect](mailto:sumajayanjali@gmail.com)
-
-</div>
+<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
