@@ -19,8 +19,6 @@ Passionate about building innovative digital experiences and solving real-world 
 I'm Suma Jayanjali, an Artificial Intelligence student with a strong foundation in programming, data structures, and web development.
 
 - 💡 Interested in software development, AI and problem-solving.
-- 🌱 Currently exploring React, RAG and core technical fundamentals.
-- 🎯 Focused on building practical projects and continuously improving my skills.
 
 ## 🛠️ Technical Skills
 
@@ -31,26 +29,6 @@ I'm Suma Jayanjali, an Artificial Intelligence student with a strong foundation 
 **Core Concepts:** Data Structures, SQL, Artificial Intelligence, Machine Learning
 
 **Tools:** Git, GitHub, VS Code, MySQL
-
-## 🚀 Featured Projects
-
-**01. Smart Traffic Management System**
-
-An intelligent system designed to support efficient traffic monitoring and improve urban transportation management.
-
-*Python | Machine Learning | Data Analysis*
-
-**02. Item Found or Not**
-
-A practical item-tracking concept that helps users report, search for, and identify misplaced belongings.
-
-*Python | Web Development | Database*
-
-**03. Cancer Detection System**
-
-A machine learning solution that supports early cancer detection by analyzing medical data and identifying risk patterns.
-
-*Python | Machine Learning | Healthcare AI*
 
 ## 🎓 Education
 
