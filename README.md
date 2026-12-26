@@ -8,7 +8,7 @@
 
 Passionate about building innovative digital experiences and solving real-world problems through code and technology.
 
-[🌐 Portfolio](https://sumajayanjali.github.io/my_portfolio/) • [LinkedIn](https://linkedin.com/in/suma-jayanjali-n-52286b348/) • [LeetCode](https://leetcode.com/u/SumaJayanjali/)
+[🌐 Portfolio](https://sumajayanjali.github.io/my_portfolio/) • [LinkedIn](https://www.linkedin.com/in/suma-jayanjali-nalla-52286b348/) • [LeetCode](https://leetcode.com/u/SumaJayanjali/)
 
 </div>
 
