@@ -22,7 +22,7 @@ I'm Suma Jayanjali, an Artificial Intelligence student with a strong foundation 
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=sumajayanjali&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-device?username=sumajayanjali&mode=dark&v=2026-11-11" width="100%" alt="Anjali's code pet" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=sumajayanjali&mode=dark&v=2026-12-28" width="100%" alt="Anjali's code pet" />
 </picture>
 <p align="center">
   <i>My pet grows with my contributions, glows after a year of consistency, and sleeps after two inactive weeks.</i>
